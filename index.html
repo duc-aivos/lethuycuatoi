@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lệ Thủy Paradise</title>
+    <link rel="icon" type="image/x-icon" href="imgs/favico.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <style>
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+
+        body,
+        html {
+            scroll-behavior: smooth !important;
+        }
+        /* Custom CSS for provided images */
+        .hero-img {
+            max-width: 100%;
+            height: auto;
+        }
+        .grid-img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+        }
+        .blog-img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="antialiased px-4 md:px-0">
+    <!-- Header -->
+    <header>
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-10">
+            <div class="flex items-center">
+                <a href="/app.html" style="font-family: 'Nothing You Could Do', cursive;" class="text-2xl font-bold">
+                    Lệ Thủy Paradise</a>
+                <button class="ml-auto bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-2.5">
+                    <svg class="w-5 h-5 sm:h-6 sm:w-6" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M20.8426 17.1449C20.5099 17.9135 20.1161 18.6211 19.6598 19.2715C19.0378 20.1583 18.5286 20.7721 18.1361 21.113C17.5277 21.6724 16.8759 21.959 16.1779 21.9753C15.6768 21.9753 15.0725 21.8327 14.3691 21.5434C13.6633 21.2555 13.0148 21.113 12.4217 21.113C11.7998 21.113 11.1327 21.2555 10.4193 21.5434C9.70469 21.8327 9.12904 21.9834 8.68892 21.9984C8.01957 22.0269 7.35239 21.7322 6.68644 21.113C6.26139 20.7422 5.72974 20.1067 5.09285 19.2063C4.40951 18.2449 3.84772 17.13 3.4076 15.8589C2.93624 14.486 2.69995 13.1565 2.69995 11.8694C2.69995 10.3951 3.01853 9.12345 3.65665 8.05784C4.15815 7.20191 4.82533 6.52672 5.66035 6.03105C6.49537 5.53539 7.39761 5.2828 8.36925 5.26664C8.9009 5.26664 9.59809 5.43109 10.4645 5.75429C11.3284 6.07858 11.8832 6.24303 12.1264 6.24303C12.3082 6.24303 12.9245 6.05074 13.9692 5.66738C14.9571 5.31186 15.7909 5.16466 16.474 5.22264C18.3249 5.37202 19.7155 6.10167 20.6402 7.41619C18.9849 8.4192 18.166 9.82403 18.1823 11.6262C18.1972 13.03 18.7065 14.1981 19.7073 15.1256C20.1609 15.5561 20.6674 15.8888 21.231 16.1251C21.1087 16.4795 20.9797 16.819 20.8426 17.1449ZM16.5975 0.440369C16.5975 1.54062 16.1956 2.56792 15.3944 3.51878C14.4275 4.64917 13.258 5.30236 11.9898 5.19929C11.9736 5.06729 11.9642 4.92837 11.9642 4.78239C11.9642 3.72615 12.424 2.59576 13.2406 1.67152C13.6483 1.20356 14.1667 0.814453 14.7955 0.504058C15.4229 0.198295 16.0163 0.0292007 16.5744 0.000244141C16.5907 0.147331 16.5975 0.294426 16.5975 0.440355V0.440369Z"
+                            fill="white" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="bg-gray-50">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-lg py-10 pb-20">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div style="min-width:300px;" data-aos="fade-right" data-aos-delay="50">
+                    <img class="hero-img rounded-lg" src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxMHx8Q3Vva2VkJTIwc2hyaXAlMjBwbGF0dGVyfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="cooked shrimp platter">
+                </div>
+                <div data-aos="fade-left" data-aos-delay="200">
+                    <h1 class="text-2xl font-bold lg:text-5xl pb-8">
+                        Discover Lệ Thủy<br>
+                        Beaches & Seafood Delights
+                    </h1>
+                    <p class="text-xl pb-8">
+                        Embrace the sun, sea, and the unique culinary heritage of Lệ Thủy in Quảng Bình.
+                        Wander along pristine beaches and savor locally sourced seafood prepared with age-old recipes.
+                    </p>
+                    <a href="#destinations" class="mb-8 inline-block text-white bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-2.5">
+                        Explore Now <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <div class="bg-gray-100 p-5 rounded max-w-[292px] flex gap-2 items-center text-center">
+                        <div class="flex space-x-1">
+                            <svg class="w-5 h-5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21 16.54 13.97 22 9.24 14.81 8.63 12 2 9.19 8.63 2 9.24 7.46 13.97 5.82 21 12 17.27Z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21 16.54 13.97 22 9.24 14.81 8.63 12 2 9.19 8.63 2 9.24 7.46 13.97 5.82 21 12 17.27Z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21 16.54 13.97 22 9.24 14.81 8.63 12 2 9.19 8.63 2 9.24 7.46 13.97 5.82 21 12 17.27Z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21 16.54 13.97 22 9.24 14.81 8.63 12 2 9.19 8.63 2 9.24 7.46 13.97 5.82 21 12 17.27Z" />
+                            </svg>
+                            <svg class="w-5 h-5 text-gray-900 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 17.27L18.18 21 16.54 13.97 22 9.24 14.81 8.63 12 2 9.19 8.63 2 9.24 7.46 13.97 5.82 21 12 17.27Z" />
+                            </svg>
+                        </div>
+                        <span class="text-dark text-xs">4.9/5 (275k Reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destination Guides Section -->
+    <section id="destinations" class="bg-white">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">
+                Discover Lệ Thủy Beaches
+            </h2>
+            <p class="mb-8 text-xl">
+                Lệ Thủy is a hidden gem along the Quảng Bình coast. Enjoy endless sandy stretches, crystal clear waters,
+                and breathtaking sunsets. Whether you are in search of solitude or local cultural experiences, our destination guides
+                will help you uncover the best-kept secrets of our coastal paradise.
+            </p>
+            <a href="#contact" class="inline-block text-white bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-2.5">
+                Get in Touch <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Local Seafood Dishes Section -->
+    <section id="seafood" class="bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">Local Seafood Dishes</h2>
+            <p class="mb-8 text-xl">
+                Savor the freshest catches and traditional recipes passed down through generations. Our local seafood dishes
+                are a true celebration of the region’s maritime heritage.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- Image 1: Fresh, South Atlantic seafood. -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwxfHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Fresh, South Atlantic seafood." class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Fresh, South Atlantic Seafood</p>
+                    </div>
+                </div>
+                <!-- Image 2: food -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwyfHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="food" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Traditional Flavors</p>
+                    </div>
+                </div>
+                <!-- Image 3: Seafood Boil -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1448043552756-e747b7a2b2b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHwzfHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Seafood Boil" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Hearty Seafood Boil</p>
+                    </div>
+                </div>
+                <!-- Image 4: white and brown ceramic plates -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1608135227059-95aacee01035?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw0fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="white and brown ceramic plates" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Artful Presentation</p>
+                    </div>
+                </div>
+                <!-- Image 9: brown and white sliced food on white ceramic plate -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1622549071350-226435092804?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw5fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="brown and white sliced food on white ceramic plate" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Exquisite Sliced Delicacies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seafood Product Shop Section -->
+    <section id="shop" class="bg-white">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">Seafood Product Shop</h2>
+            <p class="mb-8 text-xl">
+                Bring the flavors of Lệ Thủy home with a selection of locally sourced seafood products.
+                Order fresh, pre-packed seafood and authentic culinary ingredients right from our coastal markets.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- Image 5: person holding stainless steel tray with cooked food -->
+                <div class="bg-gray-100 rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1579783411194-f697db862dcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw1fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="person holding stainless steel tray with cooked food" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Market Fresh Selections</p>
+                    </div>
+                </div>
+                <!-- Image 6: orange clay on stainless steel fork -->
+                <div class="bg-gray-100 rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1628919350249-eb45d8829629?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw2fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="orange clay on stainless steel fork" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Gourmet Utensils</p>
+                    </div>
+                </div>
+                <!-- Image 8: cooked shrimp with sliced of lime and basil -->
+                <div class="bg-gray-100 rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1559742811-822873691df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw4fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="cooked shrimp with sliced of lime and basil" class="grid-img">
+                    <div class="p-4">
+                        <p class="text-gray-800 font-semibold">Signature Seafood Platters</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Blog Section -->
+    <section id="blog" class="bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">Travel Tips & Food Blog</h2>
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="md:w-1/2" data-aos="fade-right" data-aos-delay="50">
+                    <img src="https://images.unsplash.com/photo-1606850780554-b55ea4dd0b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3MzQ0MzV8MHwxfHNlYXJjaHw3fHxTZWFmb29kfGVufDB8fHx8MTc1NTY2OTUxOXww&ixlib=rb-4.1.0&q=80&w=1080" alt="brown bread on brown wooden tray" class="blog-img rounded-lg">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-4">5 Must-Know Tips for Exploring Lệ Thủy</h3>
+                    <p class="text-lg mb-4">
+                        From secret beach coves to street-side seafood stalls, our blog brings you insider advice to
+                        experience Lệ Thủy like a local. Discover where to eat, what to see, and how to travel sustainably
+                        in this coastal haven.
+                    </p>
+                    <a href="#events" class="inline-block text-white bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-2.5">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Calendar Section -->
+    <section id="events" class="bg-white">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">Upcoming Events</h2>
+            <p class="mb-8 text-xl">
+                Join us for seasonal festivals, seafood fairs, beach clean-ups, and cultural gatherings that
+                celebrate the spirit of Lệ Thủy.
+            </p>
+            <ul class="list-disc list-inside text-lg space-y-4">
+                <li><strong>Beachside Seafood Festival</strong> - Celebrate local flavors with cooking demos and live music (August 20, 2023).</li>
+                <li><strong>Sunset Yoga & Meditation</strong> - Enjoy a relaxing session on Lệ Thủy beach (September 10, 2023).</li>
+                <li><strong>Local Artisan Market</strong> - Discover handmade crafts and fresh seafood (October 5, 2023).</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-20">
+            <h2 class="text-2xl font-bold lg:text-5xl pb-8">Contact Us</h2>
+            <p class="mb-8 text-xl">
+                Have questions or need assistance planning your visit? Reach out to our friendly team and we’ll be happy to help!
+            </p>
+            <div class="space-y-4 text-lg">
+                <p><strong>Email:</strong> contact@lethuyparadise.vn</p>
+                <p><strong>Phone:</strong> +84 123 456 789</p>
+                <p><strong>Address:</strong> Phường Trung Lập, Lệ Thủy, Quảng Bình, Vietnam</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#f1f1f1]">
+        <div class="mx-auto sm:px-7 px-4 max-w-screen-xl py-10">
+            <div class="flex items-center">
+                <p class="mb-8 text-sm text-center text-gray-700 md:text-left md:mb-0">
+                    © Copyright 2023 Lệ Thủy Paradise. All Rights Reserved.
+                </p>
+                <button class="ml-auto bg-black rounded-lg hover:bg-black/80 duration-300 transition-colors border border-transparent px-8 py-2.5">
+                    <svg class="w-5 h-5 sm:h-6 sm:w-6" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M20.8426 17.1449C20.5099 17.9135 20.1161 18.6211 19.6598 19.2715C19.0378 20.1583 18.5286 20.7721 18.1361 21.113C17.5277 21.6724 16.8759 21.959 16.1779 21.9753C15.6768 21.9753 15.0725 21.8327 14.3691 21.5434C13.6633 21.2555 13.0148 21.113 12.4217 21.113C11.7998 21.113 11.1327 21.2555 10.4193 21.5434C9.70469 21.8327 9.12904 21.9834 8.68892 21.9984C8.01957 22.0269 7.35239 21.7322 6.68644 21.113C6.26139 20.7422 5.72974 20.1067 5.09285 19.2063C4.40951 18.2449 3.84772 17.13 3.4076 15.8589C2.93624 14.486 2.69995 13.1565 2.69995 11.8694C2.69995 10.3951 3.01853 9.12345 3.65665 8.05784C4.15815 7.20191 4.82533 6.52672 5.66035 6.03105C6.49537 5.53539 7.39761 5.2828 8.36925 5.26664C8.9009 5.26664 9.59809 5.43109 10.4645 5.75429C11.3284 6.07858 11.8832 6.24303 12.1264 6.24303C12.3082 6.24303 12.9245 6.05074 13.9692 5.66738C14.9571 5.31186 15.7909 5.16466 16.474 5.22264C18.3249 5.37202 19.7155 6.10167 20.6402 7.41619C18.9849 8.4192 18.166 9.82403 18.1823 11.6262C18.1972 13.03 18.7065 14.1981 19.7073 15.1256C20.1609 15.5561 20.6674 15.8888 21.231 16.1251C21.1087 16.4795 20.9797 16.819 20.8426 17.1449ZM16.5975 0.440369C16.5975 1.54062 16.1956 2.56792 15.3944 3.51878C14.4275 4.64917 13.258 5.30236 11.9898 5.19929C11.9736 5.06729 11.9642 4.92837 11.9642 4.78239C11.9642 3.72615 12.424 2.59576 13.2406 1.67152C13.6483 1.20356 14.1667 0.814453 14.7955 0.504058C15.4229 0.198295 16.0163 0.0292007 16.5744 0.000244141C16.5907 0.147331 16.5975 0.294426 16.5975 0.440355V0.440369Z"
+                            fill="white" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const swiper = new Swiper('.swiper', {
+            slidesPerView: 4,
+            spaceBetween: 10,
+            loop: true,
+            autoplay: {
+                delay: 5000
+            },
+            freeMode: true,
+            breakpoints: {
+                1320: {
+                    slidesPerView: 4
+                },
+                1000: {
+                    slidesPerView: 3
+                },
+                700: {
+                    slidesPerView: 2
+                },
+                100: {
+                    slidesPerView: 1
+                }
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
